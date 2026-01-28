@@ -1,0 +1,7 @@
+Wiring
+DHT
+out : D2
+
+OLED
+SDA : A4
+SCL : A5
